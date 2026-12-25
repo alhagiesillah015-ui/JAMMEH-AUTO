@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Jammeh Auto</title>
+
+  <link href="./src/output.css" rel="stylesheet">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top Information -->
+  <span class="block text-xs m-4 text-center animate-pulse">
+    Brikama | +220872441674 | Mon-Sat: 8am-7pm |
+    Free Inspection on Every Car
+  </span>
+
+  <!-- Header and Navigation -->
+  <header class="flex flex-wrap p-4 bg-emerald-950 justify-between items-center z-50 sticky top-0">
+
+    <a href="#home" class="font-semibold text-emerald-50 p-2 rounded-xl">
+      Jammeh Auto
+    </a>
+
+    <nav class="flex flex-wrap gap-2 md:gap-4">
+
+      <a href="#home" class="text-emerald-50 hover:text-sky-200 p-2 rounded-xl">
+        Home
+      </a>
+
+      <a href="#about" class="text-emerald-50 hover:text-sky-200 p-2 rounded-xl">
+        About
+      </a>
+
+      <a href="#service" class="text-emerald-50 hover:text-sky-200 p-2 rounded-xl">
+        Service
+      </a>
+
+      <a href="#contact" class="text-emerald-50 hover:text-sky-200 p-2 rounded-xl">
+        Contact
+      </a>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Home Section -->
+    <section id="home" class="m-8 scroll-mt-24">
+
+      <div class="flex gap-2 flex-col mb-4">
+
+        <h3 class="text-sm font-extrabold text-emerald-900">
+          JAMMEH AUTO
+        </h3>
+
+        <h2 class="text-4xl font-bold">
+          Your Complete Website
+        </h2>
+
+        <h2 class="text-4xl font-bold text-green-800">
+          &amp; Content Pack
+        </h2>
+
+        <p>
+          Everything you need to launch a clean, trustworthy, single-page
+          static website for buying and selling cars.
+        </p>
+
+      </div>
+
+      <div class="flex flex-wrap gap-2">
+
+        <a href="#contact"
+           class="bg-sky-500 hover:bg-sky-700 p-2 rounded-xl font-medium text-sm px-12">
+          Sell My Car
+        </a>
+
+        <a href="https://wa.me/+2202441674"
+           class="bg-green-700 hover:bg-green-800 p-2 rounded-xl font-medium text-sm px-12 text-green-50">
+          Chat on WhatsApp
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="m-8 scroll-mt-24">
+
+      <h2 class="text-3xl font-bold text-emerald-900 mb-4 text-center">
+        About Jammeh Auto
+      </h2>
+
+      <p class="text-gray-600 text-center mb-6">
+        We help customers find reliable cars and connect sellers
+        with interested buyers.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+        <div class="p-5 text-3xl flex flex-col bg-green-50 text-center rounded-xl">
+          <p class="font-bold">500+</p>
+          <span class="text-sm">Cars Sold</span>
+        </div>
+
+        <div class="p-5 text-3xl flex flex-col bg-blue-50 text-center rounded-xl">
+          <p class="font-bold">24hr</p>
+          <span class="text-sm">Offer for Seller</span>
+        </div>
+
+        <div class="p-5 text-3xl flex flex-col bg-violet-50 text-center rounded-xl">
+          <p class="font-bold">100%</p>
+          <span class="text-sm">Support</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Featured Cars -->
+    <section class="m-8 text-center">
+
+      <div class="mb-6">
+
+        <h2 class="text-2xl font-bold text-emerald-900">
+          Featured Cars
+        </h2>
+
+        <p class="text-gray-600">
+          Explore our featured cars, ready to drive today.
+        </p>
+
+      </div>
+
+      <div class="flex flex-col rounded-xl bg-blue-50 border overflow-hidden border-blue-300">
+
+        <img
+          src="https://i.pinimg.com/736x/06/e6/9b/06e69bb3de41424c7ed93c174887c02d.jpg"
+          alt="Toyota Camry"
+          class="w-full h-64 object-cover"
+        >
+
+        <div class="m-8">
+          <p class="font-bold">2019 Toyota Camry 2.5</p>
+          <p>Transmission: Automatic</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Search Section -->
+    <section class="m-8 flex items-center justify-center gap-2">
+
+      <input
+        id="carSearch"
+        class="p-2 border rounded-xl"
+        type="text"
+        placeholder="Search cars"
+      >
+
+      <button
+        type="button"
+        onclick="searchCars()"
+        class="bg-green-900 p-2 text-green-50 rounded-xl"
+      >
+        Search
+      </button>
+
+    </section>
+
+    <!-- Service / Cars for Sale -->
+    <section id="service" class="m-8 scroll-mt-24">
+
+      <h2 class="text-3xl font-bold text-emerald-900 mb-4 text-center">
+        Find Your Dream Car
+      </h2>
+
+      <p class="text-gray-600 text-center mb-6">
+        Explore our selection of cars and find the perfect match
+        for your journey. Compare models, check prices, and contact us today!
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Car 1 -->
+        <div class="car-card bg-white border border-gray-200 rounded-xl overflow-hidden shadow-lg">
+
+          <img
+            src="https://i.pinimg.com/736x/94/ea/3f/94ea3fccdac6a685c6b387c301798185.jpg"
+            alt="2024 GMC Hummer EV"
+            class="w-full h-48 object-cover"
+          >
+
+          <div class="p-4 flex flex-col gap-2">
+
+            <h3 class="text-xl font-bold">
+              2024 GMC Hummer EV
+            </h3>
+
+            <div class="flex flex-wrap items-center gap-2">
+
+              <span class="bg-amber-500 text-white text-sm px-3 py-2 rounded-xl">
+                GMD 7,144,700
+              </span>
+
+              <a href="tel:+220866661241"
+                 class="bg-blue-600 hover:bg-blue-800 text-white text-sm px-3 py-2 rounded-xl">
+                Contact
+              </a>
+
+              <a href="https://wa.me/+2202441674"
+                 class="bg-green-600 hover:bg-green-800 text-white text-sm px-3 py-2 rounded-xl">
+                WhatsApp
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Car 2 -->
+        <div class="car-card bg-white border border-gray-200 rounded-xl overflow-hidden shadow-lg">
+
+          <img
+            src="https://i.pinimg.com/1200x/91/00/c8/9100c855c36f928a8df7acb5fe1afd05.jpg"
+            alt="2020 Toyota Corolla"
+            class="w-full h-48 object-cover"
+          >
+
+          <div class="p-4 flex flex-col gap-2">
+
+            <h3 class="text-xl font-bold">
+              Mitsubishi Pajero
+            </h3>
+
+            <div class="flex flex-wrap items-center gap-2">
+
+              <span class="bg-amber-500 text-white text-sm px-3 py-2 rounded-xl">
+                 $3,650/ GMD 750,000
+              </span>
+
+              <a href="tel:+220866661241"
+                 class="bg-blue-600 hover:bg-blue-800 text-white text-sm px-3 py-2 rounded-xl">
+                Contact
+              </a>
+
+              <a href="https://wa.me/+2202441674"
+                 class="bg-green-600 hover:bg-green-800 text-white text-sm px-3 py-2 rounded-xl">
+                WhatsApp
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Car 3 -->
+        <div class="car-card bg-white border border-gray-200 rounded-xl overflow-hidden shadow-lg">
+
+          <img
+            src="https://i.pinimg.com/1200x/46/3f/89/463f89f237e0bed799d2a0c512587472.jpg"
+            alt="Toyota Land Cruiser Prado"
+            class="w-full h-48 object-cover"
+          >
+
+          <div class="p-4 flex flex-col gap-2">
+
+            <h3 class="text-xl font-bold">
+              Toyota Land Cruiser Prado
+            </h3>
+
+            <div class="flex flex-wrap items-center gap-2">
+
+              <span class="bg-amber-500 text-white text-sm px-3 py-2 rounded-xl">
+                $63,525 / GMD 4,700,000
+              </span>
+
+              <a href="tel:+220866661241"
+                 class="bg-blue-600 hover:bg-blue-800 text-white text-sm px-3 py-2 rounded-xl">
+                Contact
+              </a>
+
+              <a href="https://wa.me/+2202441674"
+                 class="bg-green-600 hover:bg-green-800 text-white text-sm px-3 py-2 rounded-xl">
+                WhatsApp
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+          <!-- #car4-->
+        <div class="car-card bg-white border border-gray-200 rounded-xl overflow-hidden shadow-lg">
+
+          <img
+            src="https://i.pinimg.com/736x/98/b4/b8/98b4b8172ce186e665da916ec7a2af79.jpg"
+            alt="Toyota Land Cruiser Prado"
+            class="w-full h-48 object-cover"
+          >
+
+          <div class="p-4 flex flex-col gap-2">
+
+            <h3 class="text-xl font-bold">
+              NEW 2026 TOYOTA 4RUNNER 
+            </h3>
+
+            <div class="flex flex-wrap items-center gap-2">
+
+              <span class="bg-amber-500 text-white text-sm px-3 py-2 rounded-xl">
+                $47,986 /GMD 4.56 million
+              </span>
+
+              <a href="tel:+220866661241"
+                 class="bg-blue-600 hover:bg-blue-800 text-white text-sm px-3 py-2 rounded-xl">
+                Contact
+              </a>
+
+              <a href="https://wa.me/+2441674"
+                 class="bg-green-600 hover:bg-green-800 text-white text-sm px-3 py-2 rounded-xl">
+                WhatsApp
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+        <!-- #Car 5-->
+        <div class="car-card bg-white border border-gray-200 rounded-xl overflow-hidden shadow-lg">
+
+          <img
+            src="https://i.pinimg.com/736x/98/b4/b8/98b4b8172ce186e665da916ec7a2af79.jpg"
+            alt="Toyota Land Cruiser Prado"
+            class="w-full h-48 object-cover"
+          >
+
+          <div class="p-4 flex flex-col gap-2">
+
+            <h3 class="text-xl font-bold">
+              2019 TOYOTA FORTUNER 2.4GD6
+            </h3>
+
+            <div class="flex flex-wrap items-center gap-2">
+
+              <span class="bg-amber-500 text-white text-sm px-3 py-2 rounded-xl">
+                  $34,500 USD/3,500,000 GMD
+              </span>
+
+              <a href="tel:+220866661241"
+                 class="bg-blue-600 hover:bg-blue-800 text-white text-sm px-3 py-2 rounded-xl">
+                Contact
+              </a>
+
+              <a href="https://wa.me/+2202441674"
+                 class="bg-green-600 hover:bg-green-800 text-white text-sm px-3 py-2 rounded-xl">
+                WhatsApp
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+
+        <!-- #car 6-->
+        <div class="car-card bg-white border border-gray-200 rounded-xl overflow-hidden shadow-lg">
+
+          <img
+            src="https://i.pinimg.com/736x/4d/ec/81/4dec81b30cdf2c046025c36a4a0aeb84.jpg"
+            alt="Toyota Land Cruiser Prado"
+            class="w-full h-48 object-cover"
+          >
+
+          <div class="p-4 flex flex-col gap-2">
+
+            <h3 class="text-xl font-bold">
+               Mitsubishi's New Pajero
+            </h3>
+
+            <div class="flex flex-wrap items-center gap-2">
+
+              <span class="bg-amber-500 text-white text-sm px-3 py-2 rounded-xl">
+                  US$ 49,300/GMD 3.30 million
+              </span>
+
+              <a href="tel:+220866661241"
+                 class="bg-blue-600 hover:bg-blue-800 text-white text-sm px-3 py-2 rounded-xl">
+                Contact
+              </a>
+
+              <a href="https://wa.me/+2202441674"
+                 class="bg-green-600 hover:bg-green-800 text-white text-sm px-3 py-2 rounded-xl">
+                WhatsApp
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Contact Footer -->
+  <footer id="contact"
+          class="bg-emerald-950 text-white px-8 py-12 mt-12 scroll-mt-24">
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- Company and Contact -->
+      <div class="flex flex-col gap-3">
+
+        <h2 class="text-2xl font-bold text-emerald-300">
+          JAMMEH AUTO
+        </h2>
+
+        <p class="text-emerald-100 text-sm">
+          Find your next car with Jammeh Auto.
+          Contact us for prices, availability, and your car requirements.
+        </p>
+
+        <a href="tel:+222441674"
+           class="bg-blue-600 hover:bg-blue-700 p-3 rounded-xl text-center">
+          Call Us
+        </a>
+
+        <a href="https://wa.me/+2202441674"
+           class="bg-green-600 hover:bg-green-700 p-3 rounded-xl text-center">
+          WhatsApp Us
+        </a>
+
+        <a href="mailto:info@jammehauto.com"
+           class="bg-sky-600 hover:bg-sky-700 p-3 rounded-xl text-center">
+          Email Us
+        </a>
+
+        <a href="sms:+220866661241"
+           class="bg-gray-700 hover:bg-gray-600 p-3 rounded-xl text-center">
+          Send a Text Message
+        </a>
+
+      </div>
+
+      <!-- Subscribe -->
+      <div>
+
+        <h3 class="text-xl font-bold mb-4">
+          Subscribe
+        </h3>
+
+        <p class="text-sm text-emerald-100 mb-4">
+          Get updates on new cars and special offers.
+        </p>
+
+        <form onsubmit="subscribe(event)" class="flex flex-col gap-3">
+
+          <input
+            type="email"
+            id="subscriberEmail"
+            placeholder="Enter your email"
+            required
+            class="bg-white text-black p-3 rounded-xl"
+          >
+
+          <button type="submit"
+                  class="bg-emerald-500 hover:bg-emerald-600 p-3 rounded-xl font-bold">
+            Subscribe
+          </button>
+
+        </form>
+
+      </div>
+
+      <!-- Customer Requirements -->
+      <div>
+
+        <h3 class="text-xl font-bold mb-4">
+          Send Your Requirements
+        </h3>
+
+        <form onsubmit="sendMessage(event)" class="flex flex-col gap-3">
+
+          <input
+            type="text"
+            id="customerName"
+            placeholder="Your name"
+            required
+            class="bg-white text-black p-3 rounded-xl"
+          >
+
+          <textarea
+            id="customerMessage"
+            placeholder="Enter your preferred car, budget, and requirements."
+            rows="4"
+            required
+            class="bg-white text-black p-3 rounded-xl"
+          ></textarea>
+
+          <button type="submit"
+                  class="bg-sky-600 hover:bg-sky-700 p-3 rounded-xl font-bold">
+            Send Message
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="border-t border-emerald-700 mt-8 pt-6 text-center text-sm text-emerald-200">
+      &copy; 2026 Jammeh Auto. All rights reserved.
+    </div>
+
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+
+    // Search Cars
+    function searchCars() {
+      const query = document.getElementById("carSearch")
+        .value.trim().toLowerCase();
+
+      const cars = document.querySelectorAll(".car-card");
+
+      cars.forEach(function (car) {
+        const name = car.querySelector("h3").textContent.toLowerCase();
+
+        car.style.display = name.includes(query) ? "" : "none";
+      });
+
+      document.getElementById("service").scrollIntoView({
+        behavior: "smooth"
+      });
+    }
+
+    // Subscribe by Email
+    function subscribe(event) {
+      event.preventDefault();
+
+      const email = document.getElementById("subscriberEmail").value;
+
+      window.location.href =
+        "mailto:info@jammehauto.com?subject=Subscription%20Request&body=" +
+        encodeURIComponent("Please subscribe this email: " + email);
+    }
+
+    // Send Requirements to WhatsApp
+    function sendMessage(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("customerName").value;
+      const message = document.getElementById("customerMessage").value;
+
+      const text = "Name: " + name + "\nRequirements: " + message;
+
+      window.location.href =
+        "https://wa.me/+2202441674?text=" + encodeURIComponent(text);
+    }
+
+  </script>
+
+</body>
+</html>
